@@ -1,0 +1,4 @@
+**Plamena (12.03.2016):**
+* - integrate the "state object"
+* - clear the unused files
+* - refactor some js code
