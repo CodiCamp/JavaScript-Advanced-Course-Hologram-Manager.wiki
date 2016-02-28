@@ -5,3 +5,6 @@
 
 **Aleksandar**
 * Unbind 'app:init' events after init.
+
+**Vesko (12.03.2016):**
+* Video and images transfer via WebSocket
