@@ -2,3 +2,6 @@
 * integrate the "state object"
 * clear the unused files
 * refactor some js code
+
+**Aleksandar**
+* Unbind 'app:init' events after init.
