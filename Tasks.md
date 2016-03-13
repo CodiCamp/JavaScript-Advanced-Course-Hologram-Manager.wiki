@@ -9,3 +9,10 @@
 
 **Vesko (12.03.2016):**
 * Video and images transfer via WebSocket
+
+**Ani (20.03.2016)**
+* Implementd Firebase to replace indexDB
+
+**Daniel (20.03.2016)**
+* Implement the new navigation
+* Cooperate with Plamena to connect Navigation -> State -> view.render()
