@@ -22,8 +22,8 @@
 **Plamena (10.04.2016)**
 * Realize the binding of views via the state object of the app
 
-** Veskom(10.04.2016) **
+**Veskom(10.04.2016)**
 * Menu and login designs
 
 **Daniel (10.04.2016)**
-*Menu and login designs and views
+* Menu and login designs and views
