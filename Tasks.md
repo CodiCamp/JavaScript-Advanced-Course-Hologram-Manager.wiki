@@ -11,7 +11,6 @@
 
 **Vesko:**
 * Video and images transfer via WebSocket
-* Menu and login designs
 
 **Ani (20.03.2016)**
 * Implementd Firebase to replace indexDB
@@ -22,3 +21,9 @@
 
 **Plamena (10.04.2016)**
 * Realize the binding of views via the state object of the app
+
+** Veskom(10.04.2016) **
+* Menu and login designs
+
+**Daniel (10.04.2016)**
+*Menu and login designs and views
