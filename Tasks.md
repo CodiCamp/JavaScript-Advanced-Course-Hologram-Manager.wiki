@@ -19,3 +19,6 @@
 **Daniel (20.03.2016)**
 * Implement the new navigation
 * Cooperate with Plamena to connect Navigation -> State -> view.render()
+
+**Plamena (10.04.2016)**
+* Realize the binding of views via the state object of the app
