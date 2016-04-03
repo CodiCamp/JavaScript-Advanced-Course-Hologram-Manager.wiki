@@ -9,7 +9,7 @@
 * Login view
 * Authentication & OAuth
 
-**Vesko (12.03.2016):**
+**Vesko:**
 * Video and images transfer via WebSocket
 * Menu and login designs
 
