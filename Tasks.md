@@ -6,6 +6,8 @@
 **Aleksandar**
 * Unbind 'app:init' events after init.
 * Open up the site in browser when we start grunt
+* Login view
+* Authentication & OAuth
 
 **Vesko (12.03.2016):**
 * Video and images transfer via WebSocket
