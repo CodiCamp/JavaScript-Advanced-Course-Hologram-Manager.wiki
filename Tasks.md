@@ -9,6 +9,7 @@
 
 **Vesko (12.03.2016):**
 * Video and images transfer via WebSocket
+* Menu and login designs
 
 **Ani (20.03.2016)**
 * Implementd Firebase to replace indexDB
