@@ -1,29 +1,28 @@
 **Plamena (12.03.2016):**
-* integrate the "state object"
+* **Fixed** - integrate the "state object"
 * clear the unused files
-* refactor some js code
+* **Fixed** - refactor some js code
+**Plamena (10.04.2016)**
+* **Done** - Realize the binding of views via the state object of the app
 
 **Aleksandar**
-* Unbind 'app:init' events after init.
+* **Fixed** - Unbind 'app:init' events after init.
 * Open up the site in browser when we start grunt
 * Login view
 * Authentication & OAuth
 
 **Vesko:**
-* Video and images transfer via WebSocket
+* **To be implemented** - Video and images transfer via WebSocket
+**Vesko (10.04.2016)**
+* **Done** - Menu and login designs
+* Research Hammer.js for touch gesures
 
 **Ani (20.03.2016)**
-* Implementd Firebase to replace indexDB
+* **In progress** - Implement Firebase to replace indexDB
 
 **Daniel (20.03.2016)**
 * Implement the new navigation
-* Cooperate with Plamena to connect Navigation -> State -> view.render()
-
-**Plamena (10.04.2016)**
-* Realize the binding of views via the state object of the app
-
-**Veskom(10.04.2016)**
-* Menu and login designs
+* **DOne** - Cooperate with Plamena to connect Navigation -> State -> view.render()
 
 **Daniel (10.04.2016)**
 * Menu and login designs and views
